@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1a10"/>
+      <stop offset="100%" style="stop-color:#061008"/>
+    </linearGradient>
+    <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#141e16"/>
+      <stop offset="100%" style="stop-color:#0c1410"/>
+    </linearGradient>
+    <linearGradient id="cardGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1d4a28"/>
+      <stop offset="100%" style="stop-color:#0f2a18"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4caf50"/>
+      <stop offset="100%" style="stop-color:#2e7d32"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bg3)"/>
+
+  <!-- Bg glow -->
+  <circle cx="300" cy="225" r="200" fill="rgba(76,175,80,0.04)"/>
+
+  <!-- Phone frame left -->
+  <rect x="80" y="30" width="175" height="340" rx="22" fill="#0a0f0a" stroke="rgba(76,175,80,0.3)" stroke-width="2"/>
+  <rect x="86" y="36" width="163" height="328" rx="18" fill="url(#phoneGrad)"/>
+  <!-- Notch -->
+  <rect x="145" y="36" width="45" height="12" rx="6" fill="#0a0f0a"/>
+  <!-- Screen content -->
+  <!-- Header -->
+  <rect x="86" y="48" width="163" height="50" rx="0" fill="rgba(20,40,24,0.9)"/>
+  <text x="168" y="68" text-anchor="middle" fill="rgba(240,237,230,0.5)" font-family="Arial, sans-serif" font-size="8" letter-spacing="1">VERDANT</text>
+  <text x="168" y="82" text-anchor="middle" fill="#4caf50" font-family="Arial, sans-serif" font-size="9" font-weight="600">Добро пожаловать</text>
+
+  <!-- Balance card -->
+  <rect x="96" y="104" width="143" height="80" rx="10" fill="url(#cardGreen)"/>
+  <text x="110" y="124" fill="rgba(240,237,230,0.5)" font-family="Arial, sans-serif" font-size="8">Ваш баланс</text>
+  <text x="110" y="148" fill="white" font-family="Georgia, serif" font-size="20" font-weight="700">₽ 42 800</text>
+  <text x="110" y="164" fill="rgba(76,175,80,0.8)" font-family="Arial, sans-serif" font-size="8">↓ CO₂: 12.4 кг сохранено</text>
+  <!-- Leaf icon -->
+  <ellipse cx="220" cy="135" rx="12" ry="16" fill="rgba(76,175,80,0.2)" transform="rotate(-20, 220, 135)"/>
+  <path d="M220 148 Q212 130 224 120 Q232 130 220 148" fill="url(#leafGrad)" opacity="0.6"/>
+
+  <!-- Mini chart -->
+  <polyline points="96,220 116,210 136,215 156,200 176,205 196,195 216,188 239,182"
+    stroke="#4caf50" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <polygon points="96,230 116,220 136,225 156,210 176,215 196,205 216,198 239,192 239,230"
+    fill="rgba(76,175,80,0.1)"/>
+
+  <!-- Transactions -->
+  <g font-family="Arial, sans-serif" font-size="8">
+    <text x="110" y="248" fill="rgba(240,237,230,0.4)" font-size="7" letter-spacing="1">ТРАНЗАКЦИИ</text>
+    <line x1="96" y1="253" x2="239" y2="253" stroke="rgba(76,175,80,0.1)" stroke-width="1"/>
+
+    <circle cx="108" cy="268" r="8" fill="rgba(76,175,80,0.2)"/>
+    <text x="108" y="271" text-anchor="middle" fill="#4caf50" font-size="8">🌿</text>
+    <text x="122" y="267" fill="rgba(240,237,230,0.7)">Супермаркет</text>
+    <text x="122" y="277" fill="rgba(240,237,230,0.3)" font-size="7">+2 эко-балла</text>
+    <text x="228" y="267" text-anchor="end" fill="white">-840₽</text>
+
+    <circle cx="108" cy="296" r="8" fill="rgba(200,169,110,0.15)"/>
+    <text x="108" y="299" text-anchor="middle" fill="#C8A96E" font-size="8">⚡</text>
+    <text x="122" y="295" fill="rgba(240,237,230,0.7)">Электрокар</text>
+    <text x="122" y="305" fill="rgba(240,237,230,0.3)" font-size="7">+5 эко-баллов</text>
+    <text x="228" y="295" text-anchor="end" fill="white">-320₽</text>
+
+    <circle cx="108" cy="324" r="8" fill="rgba(76,175,80,0.2)"/>
+    <text x="108" y="327" text-anchor="middle" fill="#4caf50" font-size="8">♻</text>
+    <text x="122" y="323" fill="rgba(240,237,230,0.7)">Кэшбэк</text>
+    <text x="122" y="333" fill="#4caf50" font-size="7">Эко-бонус</text>
+    <text x="228" y="323" text-anchor="end" fill="#4caf50">+150₽</text>
+  </g>
+
+  <!-- Bottom nav -->
+  <rect x="86" y="340" width="163" height="24" rx="0" fill="rgba(10,20,12,0.9)"/>
+  <g fill="rgba(240,237,230,0.3)" font-family="Arial" font-size="8" text-anchor="middle">
+    <text x="110" y="355">⌂</text>
+    <text x="140" y="355" fill="#4caf50">◎</text>
+    <text x="168" y="355">◷</text>
+    <text x="196" y="355">⊙</text>
+    <text x="224" y="355">☰</text>
+  </g>
+  <!-- Home button line -->
+  <rect x="148" y="362" width="43" height="3" rx="1.5" fill="rgba(240,237,230,0.2)"/>
+
+  <!-- Phone 2 (background, offset) -->
+  <rect x="310" y="60" width="160" height="310" rx="20" fill="rgba(10,20,12,0.5)" stroke="rgba(76,175,80,0.1)" stroke-width="1.5" transform="rotate(8, 390, 215)"/>
+
+  <!-- Stats panel right -->
+  <rect x="360" y="30" width="200" height="390" rx="8" fill="rgba(12,20,14,0.9)" stroke="rgba(76,175,80,0.12)" stroke-width="1"/>
+  <text x="380" y="58" fill="rgba(240,237,230,0.4)" font-family="Arial, sans-serif" font-size="9" letter-spacing="2">ЭКО-СТАТИСТИКА</text>
+
+  <!-- Circular progress -->
+  <circle cx="460" cy="130" r="55" fill="none" stroke="rgba(76,175,80,0.1)" stroke-width="8"/>
+  <circle cx="460" cy="130" r="55" fill="none" stroke="#4caf50" stroke-width="8"
+    stroke-dasharray="277" stroke-dashoffset="69" stroke-linecap="round"
+    transform="rotate(-90, 460, 130)"/>
+  <text x="460" y="124" text-anchor="middle" fill="white" font-family="Georgia, serif" font-size="22" font-weight="700">75%</text>
+  <text x="460" y="142" text-anchor="middle" fill="rgba(240,237,230,0.4)" font-family="Arial, sans-serif" font-size="9">цель месяца</text>
+
+  <!-- Eco metrics -->
+  <g font-family="Arial, sans-serif">
+    <rect x="376" y="200" width="172" height="40" rx="4" fill="rgba(76,175,80,0.08)"/>
+    <text x="396" y="218" fill="rgba(240,237,230,0.5)" font-size="9">CO₂ сохранено</text>
+    <text x="396" y="233" fill="#4caf50" font-size="16" font-weight="700">12.4 кг</text>
+    <text x="520" y="233" fill="rgba(76,175,80,0.6)" font-size="9">этот месяц</text>
+
+    <rect x="376" y="248" width="172" height="40" rx="4" fill="rgba(76,175,80,0.05)"/>
+    <text x="396" y="266" fill="rgba(240,237,230,0.5)" font-size="9">Эко-баллы</text>
+    <text x="396" y="281" fill="#C8A96E" font-size="16" font-weight="700">1 284</text>
+
+    <rect x="376" y="296" width="80" height="40" rx="4" fill="rgba(76,175,80,0.05)"/>
+    <text x="386" y="314" fill="rgba(240,237,230,0.5)" font-size="9">Деревья</text>
+    <text x="386" y="329" fill="white" font-size="14" font-weight="700">3 🌲</text>
+
+    <rect x="464" y="296" width="84" height="40" rx="4" fill="rgba(76,175,80,0.05)"/>
+    <text x="474" y="314" fill="rgba(240,237,230,0.5)" font-size="9">Уровень</text>
+    <text x="474" y="329" fill="#4caf50" font-size="14" font-weight="700">Эко★</text>
+  </g>
+
+  <!-- Weekly bar chart small -->
+  <text x="380" y="360" fill="rgba(240,237,230,0.3)" font-family="Arial, sans-serif" font-size="8" letter-spacing="1">АКТИВНОСТЬ</text>
+  <g>
+    <rect x="380" y="390" width="16" height="10" rx="2" fill="rgba(76,175,80,0.3)"/>
+    <rect x="402" y="380" width="16" height="20" rx="2" fill="rgba(76,175,80,0.4)"/>
+    <rect x="424" y="370" width="16" height="30" rx="2" fill="rgba(76,175,80,0.6)"/>
+    <rect x="446" y="375" width="16" height="25" rx="2" fill="rgba(76,175,80,0.5)"/>
+    <rect x="468" y="365" width="16" height="35" rx="2" fill="#4caf50"/>
+    <rect x="490" y="372" width="16" height="28" rx="2" fill="rgba(76,175,80,0.5)"/>
+    <rect x="512" y="368" width="16" height="32" rx="2" fill="rgba(76,175,80,0.6)"/>
+  </g>
+  <g fill="rgba(240,237,230,0.25)" font-family="Arial, sans-serif" font-size="7" text-anchor="middle">
+    <text x="388" y="408">Пн</text>
+    <text x="410" y="408">Вт</text>
+    <text x="432" y="408">Ср</text>
+    <text x="454" y="408">Чт</text>
+    <text x="476" y="408">Пт</text>
+    <text x="498" y="408">Сб</text>
+    <text x="520" y="408">Вс</text>
+  </g>
+</svg>

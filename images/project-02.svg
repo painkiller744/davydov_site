@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0e10"/>
+      <stop offset="100%" style="stop-color:#0e0808"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a1820"/>
+      <stop offset="100%" style="stop-color:#1a0e14"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="450" fill="url(#bg2)"/>
+
+  <!-- Subtle grid -->
+  <g stroke="rgba(200,100,100,0.04)" stroke-width="1">
+    <line x1="0" y1="75" x2="600" y2="75"/>
+    <line x1="0" y1="150" x2="600" y2="150"/>
+    <line x1="0" y1="225" x2="600" y2="225"/>
+    <line x1="0" y1="300" x2="600" y2="300"/>
+    <line x1="0" y1="375" x2="600" y2="375"/>
+    <line x1="100" y1="0" x2="100" y2="450"/>
+    <line x1="200" y1="0" x2="200" y2="450"/>
+    <line x1="300" y1="0" x2="300" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="500" y1="0" x2="500" y2="450"/>
+  </g>
+
+  <!-- Colour palette swatches -->
+  <text x="40" y="38" fill="rgba(240,237,230,0.4)" font-family="Arial, sans-serif" font-size="11" letter-spacing="2">VESPER STUDIO · COLOR PALETTE</text>
+  <rect x="40" y="48" width="60" height="60" rx="4" fill="#1C1C2E"/>
+  <rect x="108" y="48" width="60" height="60" rx="4" fill="#C8A96E"/>
+  <rect x="176" y="48" width="60" height="60" rx="4" fill="#F0EDE6"/>
+  <rect x="244" y="48" width="60" height="60" rx="4" fill="#8B7355"/>
+  <rect x="312" y="48" width="60" height="60" rx="4" fill="#2A2A3E"/>
+  <g fill="rgba(240,237,230,0.3)" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">
+    <text x="70" y="122">#1C1C2E</text>
+    <text x="138" y="122">#C8A96E</text>
+    <text x="206" y="122">#F0EDE6</text>
+    <text x="274" y="122">#8B7355</text>
+    <text x="342" y="122">#2A2A3E</text>
+  </g>
+
+  <!-- Logo large -->
+  <rect x="400" y="30" width="160" height="160" rx="8" fill="#F0EDE6"/>
+  <!-- V logo mark -->
+  <polygon points="430,60 480,160 530,60" fill="none" stroke="#1C1C2E" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="445,60 480,140 515,60" fill="#C8A96E" opacity="0.8"/>
+  <text x="480" y="188" text-anchor="middle" fill="rgba(240,237,230,0.3)" font-family="Arial, sans-serif" font-size="9" letter-spacing="3">ЛОГОТИП</text>
+
+  <!-- Business card mockup -->
+  <rect x="40" y="145" width="240" height="140" rx="6" fill="url(#cardGrad)" stroke="rgba(200,169,110,0.2)" stroke-width="1"/>
+  <!-- Card content -->
+  <text x="60" y="175" fill="#C8A96E" font-family="Georgia, serif" font-size="20" font-weight="700">VESPER</text>
+  <text x="60" y="193" fill="rgba(240,237,230,0.4)" font-family="Arial, sans-serif" font-size="9" letter-spacing="4">STUDIO</text>
+  <line x1="60" y1="203" x2="200" y2="203" stroke="rgba(200,169,110,0.2)" stroke-width="1"/>
+  <text x="60" y="222" fill="rgba(240,237,230,0.7)" font-family="Arial, sans-serif" font-size="10">Алексей Петров</text>
+  <text x="60" y="237" fill="rgba(240,237,230,0.3)" font-family="Arial, sans-serif" font-size="9">Главный архитектор</text>
+  <text x="60" y="258" fill="rgba(200,169,110,0.6)" font-family="Arial, sans-serif" font-size="9">vesper-studio.ru</text>
+  <!-- V mini logo on card -->
+  <polygon points="228,160 244,190 260,160" fill="none" stroke="#C8A96E" stroke-width="2"/>
+
+  <!-- Second card rotated feel -->
+  <rect x="55" y="155" width="240" height="140" rx="6" fill="rgba(28,28,46,0.5)" stroke="rgba(200,169,110,0.08)" stroke-width="1" transform="rotate(3, 175, 225)"/>
+
+  <!-- Typography specimen -->
+  <rect x="300" y="145" width="260" height="140" rx="6" fill="rgba(15,10,20,0.8)" stroke="rgba(200,169,110,0.1)" stroke-width="1"/>
+  <text x="320" y="168" fill="rgba(240,237,230,0.35)" font-family="Arial, sans-serif" font-size="9" letter-spacing="2">TYPOGRAPHY</text>
+  <text x="320" y="200" fill="#F0EDE6" font-family="Georgia, serif" font-size="26" font-weight="700">Aa Bb</text>
+  <text x="320" y="220" fill="rgba(240,237,230,0.5)" font-family="Georgia, serif" font-size="13" font-style="italic">Playfair Display</text>
+  <line x1="320" y1="230" x2="540" y2="230" stroke="rgba(200,169,110,0.1)" stroke-width="1"/>
+  <text x="320" y="252" fill="#C8A96E" font-family="Arial, sans-serif" font-size="20" font-weight="300">Aa Bb</text>
+  <text x="320" y="272" fill="rgba(240,237,230,0.5)" font-family="Arial, sans-serif" font-size="13">Inter Light · Regular</text>
+
+  <!-- Pattern / texture block -->
+  <rect x="40" y="305" width="520" height="120" rx="6" fill="rgba(15,10,20,0.6)" stroke="rgba(200,169,110,0.08)" stroke-width="1"/>
+  <text x="60" y="328" fill="rgba(240,237,230,0.35)" font-family="Arial, sans-serif" font-size="9" letter-spacing="2">ФИРМЕННЫЙ ПАТТЕРН</text>
+  <!-- Repeating V pattern -->
+  <g stroke="rgba(200,169,110,0.15)" stroke-width="1.5" fill="none">
+    <polyline points="60,415 75,350 90,415"/>
+    <polyline points="90,415 105,350 120,415"/>
+    <polyline points="120,415 135,350 150,415"/>
+    <polyline points="150,415 165,350 180,415"/>
+    <polyline points="180,415 195,350 210,415"/>
+    <polyline points="210,415 225,350 240,415"/>
+    <polyline points="240,415 255,350 270,415"/>
+    <polyline points="270,415 285,350 300,415"/>
+    <polyline points="300,415 315,350 330,415"/>
+    <polyline points="330,415 345,350 360,415"/>
+    <polyline points="360,415 375,350 390,415"/>
+    <polyline points="390,415 405,350 420,415"/>
+    <polyline points="420,415 435,350 450,415"/>
+    <polyline points="450,415 465,350 480,415"/>
+    <polyline points="480,415 495,350 510,415"/>
+    <polyline points="510,415 525,350 540,415"/>
+  </g>
+  <!-- Highlight one V -->
+  <polyline points="240,415 255,350 270,415" stroke="#C8A96E" stroke-width="2.5" fill="none"/>
+</svg>
